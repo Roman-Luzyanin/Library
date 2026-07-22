@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel='stylesheet' href='styles.css'>
+	<script src='script.js' defer></script>
+	<title>Library</title>
+</head>
+<body>
+	<div class='sky'>
+		<div class='cloud'></div>
+		<div class='cloud2'></div>
+		<div class='sun'></div>
+	</div>
+	
+	<div class='library'>
+		<div class='roof'>
+			<div class='inside'></div>
+		</div>
+		
+		<h1>Public Library</h1>
+		
+		<div class='formWrapper'>
+			<form autocomplete='off'>
+				<input type='text' class='author' placeholder='author' required>
+													  
+				<input type='text' class='title' placeholder='title' required>
+				
+				<input type='text' 
+							 class='pages'
+							 inputmode="numeric" 
+							 maxlength="4"
+							 oninput="this.value = this.value.replace(/[^0-9]/g, '');"
+							 placeholder='pages'
+							 required>
+				
+				<select class='status' required>
+					<option value='' hidden>Select status</option>
+					<option value='read'>Read</option>
+					<option value='not read'>Not read</option>
+				</select>
+				
+				<button>Add the Book</button>
+			</form>
+		</div>
+		
+		<div class='panelWrapper'>
+			<div class='panel'>
+				<div class='search'>
+					<input type='text' placeholder='search...'>
+				</div>
+				
+				<div class='sort'>
+					<button class='byAuthorBtn'>sort by author</button>
+					<button class='byTitleBtn'>sort by title</button>
+					<button class='byDefaultBtn'>original order</button>
+				</div>
+			</div>
+		</div>
+		
+		<div class='shelfWrapper'>
+			<div class='shelf'></div>
+		</div>
+		
+		<div class='fundament'></div>
+	</div>
+	<div class='ground'></div>
+</body>
+</html>

@@ -1,0 +1,283 @@
+* {box-sizing: border-box; margin: 0}
+
+body {
+	background: linear-gradient(lightblue, white);
+}
+
+button, select {
+	cursor: pointer;
+}
+
+.sky {
+	height: 100px;
+	padding: 50px 150px 0;
+	display: flex;
+	justify-content: center;
+	gap: 200px;
+}
+
+.cloud {
+	width: 300px;
+	height: 130px;
+	background: url(./images/big-cloud.png) center / cover;
+}
+
+.cloud2 {
+	width: 160px;
+	height: 80px;
+	background: url(./images/middle-cloud.png) center / cover;
+}
+
+.sun {
+	width: 50px;
+	height: 50px;
+	border-radius: 50%;
+	background: gold;
+}
+
+.library {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.roof {
+	width: 0;
+  height: 0;
+  border-left: 200px solid transparent;
+  border-right: 200px solid transparent;
+  border-bottom: 50px solid gray;
+/*
+	margin-top: 30px;
+*/
+	display: flex;
+	justify-content: center;
+	align-items: start;
+}
+
+.inside {
+	width: 0;
+  height: 0;
+  border-left: 130px solid transparent;
+  border-right: 130px solid transparent;
+  border-bottom: 30px solid lightgray;
+  margin-top: 10px;
+  position: relative;
+}
+
+.inside::after {
+	content: '';
+	width: 20px;
+	height: 20px;
+	position: absolute;
+	transform: translate(-50%, 20%);
+	background: url(./images/logo.png) center / contain;
+}
+
+h1 {
+	width: 400px;
+	text-align: center;
+	font-weight: 500;
+	letter-spacing: 2px;
+	background: url(./images/library_bg.jpg) top / cover;
+	position: relative;
+}
+
+h1::before {
+	content: '';
+	position: absolute;
+	top: -2px;
+	left: -15px;
+	width: 40px;
+	height: 48px;
+	background: no-repeat url(./images/column.png) center / contain;
+}
+
+h1::after {
+	content: '';
+	position: absolute;
+	top: -2px;
+	right: -15px;
+	width: 40px;
+	height: 48px;
+	background: no-repeat url(./images/column.png) center / contain;
+}
+
+.formWrapper {
+	width: 600px;
+	border-top: 1px solid gray;
+	border-right: 1px solid gray;
+	border-left: 1px solid gray;
+	padding: 10px;
+	background: url(./images/wall.png) center / contain;
+}
+
+form {
+	width: 578px;
+	border: 1px solid gray;
+	text-align: center;
+	padding: 10px;
+	background: url(./images/cover.png) center / 110%;
+}
+
+form input {
+	text-align: center;
+	margin-bottom: 10px;
+} 
+
+form button {
+	margin-left: 75px;
+}
+
+.panelWrapper {
+	width: 800px;
+	border-top: 1px solid gray;
+	border-right: 1px solid gray;
+	border-left: 1px solid gray;
+	padding: 10px;
+	background: url(./images/wall.png) center / 20%;
+	position: relative;
+}
+
+.panelWrapper::before {
+	content: '';
+	position: absolute;
+	top: -30px;
+	left: -5px;
+	width: 25px;
+	height: 30px;
+	background: no-repeat url(./images/guardian.png) center / contain;
+}
+
+.panelWrapper::after {
+	content: '';
+	position: absolute;
+	top: -30px;
+	right: -5px;
+	width: 25px;
+	height: 30px;
+	transform: scaleX(-1);
+	background: no-repeat url(./images/guardian.png) center / contain;
+}
+
+.panel {
+	width: 778px;
+	border: 1px solid gray;
+	display: flex;
+	justify-content: space-between;
+	padding: 10px 50px 10px 100px;
+	background: url(./images/cover.png) center / 110%;
+}
+
+.search input {
+	text-align: center;
+}
+
+.shelfWrapper {
+	width: 1000px;
+	border: 1px solid gray;
+	padding: 10px;
+	background: url(./images/wall.png) center / 15%;
+}
+
+.shelf {
+	overflow-x: auto;
+	height: 222px;
+	border: 1px solid gray;
+	
+	display: flex;
+	gap: 10px;
+	padding: 10px;
+	background: url(./images/shelf_BG.jpg) 50% 10% / 100%;
+	scrollbar-color: Goldenrod transparent;
+}
+
+.sort button {
+	margin: 0 10px;
+}
+
+.fundament {
+	width: 1050px;
+	height: 10px;
+	background-color: gray;
+}
+
+.book {
+	width: 150px;
+	height: 200px;
+	padding: 20px 15px 10px;
+	border: 1px solid black;
+	
+	font-size: 12px;
+	border-radius: 5px;
+	flex-shrink: 0;
+	text-align: center;
+	position: relative;
+	z-index: 1;
+	
+	display: grid;
+	row-gap: 5px;
+	grid-template-rows: 1fr 3fr 1fr;
+	grid-template-columns: 1fr 1fr;
+}
+
+.book::before {
+	content: '';
+	width: 126px;
+	height: 150px;
+	border: 1px solid black;
+	border-radius: 10px;
+	position: absolute;
+	top: 10px;
+	left: 10px;
+	background: no-repeat url(./images/cover.jpg) center / 250%;
+	z-index: -1;
+}
+
+.book p:nth-child(1) {
+	position: relative;
+}
+
+.book p:nth-child(2) {
+	align-self: center;
+}
+
+.book p:nth-child(1)::after {
+	content: '';
+	position: absolute;
+	top: 110%;
+	left: 22px;
+	width: 75px;
+	height: 5px;
+	background: url(./images/line.png) center / cover;
+}
+
+.book p {
+	grid-column: span 2;
+}
+
+.book button {
+	font-size: 12px;
+}
+
+
+
+
+.ground {
+	width: 100%;
+	height: 100vw;
+	background-color: #8BA74E;
+}
+
+
+/* For Chrome, Safari, Edge, and Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* For Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+}
